@@ -1,0 +1,16 @@
+[config]
+
+name="GodotMozilla"
+binary_type="local"
+binary="app-release.aar"
+
+[dependencies]
+
+remote=[
+    "org.mozilla.geckoview:geckoview:115.0.20230626153624",
+    "androidx.core:core:1.7.0",
+    "androidx.core:core-ktx:1.7.0",
+    "androidx.fragment:fragment:1.4.1",
+    "androidx.collection:collection-ktx:1.2.0"
+]
+custom_maven_repos=["https://maven.mozilla.org/maven2/"]
